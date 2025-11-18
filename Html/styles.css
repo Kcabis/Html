@@ -1,0 +1,63 @@
+/* Scrolling H1 */
+.scrolling-heading {
+    font-size: 40px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: scroll-left 10s linear infinite;
+    text-align: center;
+    color: white;
+    background: #4b0082;     /* deep purple */
+    padding: 15px;
+}
+.head2 {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #4b0082;     /* deep purple */
+    margin-top: 50px;
+    animation: spin 5s linear infinite;
+}
+@keyframes spin {
+    from{ transform: rotate(0deg); }
+    to{ transform: rotate(360deg); }
+    
+}
+
+/* Animation */
+@keyframes scroll-left {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+
+/* Table */
+.students-table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: #fff7e6;          /* soft cream */
+    color: black;
+    border: 2px solid #ddd;
+}
+
+/* Caption */
+.students-table caption {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #4b0082;
+}
+
+/* Table heading row */
+.table-head-row {
+    background: #6a0dad;          /* rich purple */
+    color: white;
+}
+
+.students-table th,
+.students-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
